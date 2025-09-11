@@ -9,3 +9,6 @@ En esta práctica hice 3 commits:
 3. Crear archivo2.txt como ejemplo.
 
 También creé un Issue para sugerir mejoras en el README.
+
+Repositorio en GitHub: https://github.com/Nathaly22-wq/practica-nathaly-git
+
